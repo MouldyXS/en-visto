@@ -1,0 +1,25 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.tsbuildinfo
+
+# Datos privados: exportaciones de Takeout
+[Tt]akeout*/
+takeout-*
+*.zip
+*.tgz
+watch-history*
+search-history*
+[Hh]istorial de *
+MyActivity*
+!docs/takeout-format.md
+*.private.*
+
+# Claves
+.env
+.env.*
+*.pem
+*.key

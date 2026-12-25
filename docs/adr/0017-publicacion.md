@@ -29,5 +29,5 @@ El proyecto pasa de «YouTube Roast» a **En visto**, elegido por el usuario. La
 ## Dónde y cómo
 
 - **Repositorio público** [`MouldyXS/en-visto`](https://github.com/MouldyXS/en-visto), con licencia MIT.
-- **GitHub Pages**, en <https://mouldyxs.github.io/en-visto/>. `.github/workflows/web.yml` comprueba y publica cada cambio en `main`.
+- **GitHub Pages**, en <https://mouldyxs.github.io/en-visto/>. Sirve la rama `gh-pages`, que contiene solo la web compilada. `npm run publish:web` la actualiza a mano, si no hay cambios sin guardar y pasan las comprobaciones. Sin workflows, por decisión del usuario.
 - **Límite:** Pages no permite añadir cabeceras, así que el Worker no lleva la política de seguridad de la página. Lo cubre la anulación de sus funciones de red (ADR 0016).

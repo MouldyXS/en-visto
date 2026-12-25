@@ -8,7 +8,7 @@ Web que analiza en el navegador el historial de YouTube exportado con Google Tak
 - **Los temas están aplazados** (ADR 0012): el código de `src/core/topics`, `labeling` y `datasets` se conserva sin conectar.
 - Cada fase empieza solo cuando el usuario la autoriza de forma expresa en el chat. Al cerrarla, presenta el resultado frente a sus criterios obligatorios y espera.
 - Git, instalar dependencias, publicar y desplegar requieren autorización propia. La de la fase 0 cubre Git local y dependencias; GitHub y publicación van aparte.
-- **`main` es público** (`MouldyXS/en-visto`) y cada subida publica la web. La rama local `historial-local` guarda los commits anteriores: no se sube nunca, porque contiene datos retirados (ADR 0017).
+- **`main` es público** (`MouldyXS/en-visto`). Los commits llevan la fecha en UTC (`GIT_AUTHOR_DATE` y `GIT_COMMITTER_DATE` con `+0000`). La web se publica aparte, con `npm run publish:web` y permiso del usuario; sin workflows. La rama local `historial-local` guarda los commits anteriores: no se sube nunca, porque contiene datos retirados (ADR 0017).
 - Al autorizarse o cerrarse una fase, actualiza esta sección y el estado de `docs/plan-v3.md`.
 
 ## Plan

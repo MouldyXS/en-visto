@@ -81,6 +81,7 @@ ESLint impide que un módulo importe lo que no le toca.
 | `npm run e2e` | Recorridos en el Chrome instalado, en escritorio y móvil |
 | `npm run coverage` | Cobertura de la lógica; exige el 90 % de ramas |
 | `npm run build` | Compila en `dist/` |
+| `npm run publish:web` | Publica la web en GitHub Pages |
 
 El diseño completo está en [`docs/plan-v3.md`](docs/plan-v3.md), y el porqué de cada decisión, en [`docs/adr/`](docs/adr/).
 
